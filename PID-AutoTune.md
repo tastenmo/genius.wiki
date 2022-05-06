@@ -17,4 +17,9 @@ Start PID autotune for Bed with temperature 80°C
 
 `M303 E-1 S80 U1`
 
+Verify result and save to EPROM
+
+`M500`
+
+
 
